@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECO-RENOVABLE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>BIENVENIDOS A ECO-RENOVABLE</h1>
+    <nav>
+      <ul>
+        <li><a href="#">INICIO</a></li>
+        <li><a href="#">PRODUCTOS</a></li>
+        <li><a href="#">GALERÍA</a></li>
+        <li><a href="#">BLOG</a></li>
+        <li><a href="#">CONTACTO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="main-section">
+      <div class="max-content">
+        <h2>ELIGE LO MEJOR</h2>
+        <p>
+          Ofrecemos soluciones sostenibles para tu hogar y empresa con productos que aprovechan energías renovables.
+        </p>
+        <button onclick="document.getElementById('orderForm').scrollIntoView({ behavior: 'smooth' })">
+          RESERVA TU PRODUCTO
+        </button>
+      </div>
+    </section>
+
+    <section class="section-presentation">
+      <div class="max-content">
+        <div class="container-presentation">
+          <div class="presentation-info">
+            <h2>DESCUBRE</h2>
+            <p>
+              Soluciones tecnológicas y energías limpias para un futuro más verde. Explora nuestros productos y haz parte del cambio.
+            </p>
+            <div class="container-image-ceo">
+              <img src="img/LOGO.png" alt="Logo ECO-RENOVABLE" />
+              <h4>ECO-RENOVABLE</h4>
+            </div>
+          </div>
+          <div class="presentation-image">
+            <img src="img/OIP.webp" alt="Energía renovable" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-gallery">
+      <h2>GALERÍA</h2>
+      <ul class="gallery-filters">
+        <li>TODAS</li>
+        <li>PANELES SOLARES</li>
+        <li>CAMARAS SOLARES</li>
+        <li>GENERADORES SOLARES</li>
+        <li>AEROGENERADOR</li>
+      </ul>
+      <div class="gallery">
+        <img src="img/todas.jpeg" alt="Producto energía 1" />
+        <img src="img/panel-2.jpeg" alt="Producto energía 2" />
+        <img src="img/lamparas-3.jpeg" alt="Producto energía 3" />
+        <img src="img/aerogener-4.jpeg" alt="Producto energía 4" />
+      </div>
+    </section>
+
+    <section class="section-products">
+      <div class="max-content">
+        <form id="orderForm">
+          <h2>Selecciona tu producto y cantidad</h2>
+
+          <label for="productSelect">Producto:</label>
+          <select name="producto" id="productSelect" required>
+            <option value="250" data-img="img/lamparas-3.jpeg">Lámparas Solares — Q250.00</option>
+            <option value="250" data-img="img/CAMARA.jpeg">Cámaras Solares — Q250.00</option>
+            <option value="5000" data-img="img/paneles para casa.jpeg">Paneles Solares para Casa — Q5,000.00</option>
+            <option value="7500" data-img="img/aerogener-4.jpeg">Aerogenerador — Q7,500.00</option>
+          </select>
+
+          <div id="productImageContainer" style="text-align:center; margin-top:10px;">
+            <img id="productImage" src="img/lamparas-3.jpeg" alt="Imagen del producto" style="max-width: 250px; border-radius: 8px;" />
+          </div>
+
+          <label for="quantity">Cantidad:</label>
+          <input type="number" name="cantidad" id="quantity" min="1" value="1" required />
+
+          <p>Precio Total: Q<span id="totalPrice">0</span></p>
+
+          <input type="text" name="nombre" id="firstName" placeholder="Nombre *" required />
+          <input type="text" name="apellido" id="lastName" placeholder="Apellido *" required />
+          <input type="text" name="direccion" id="address" placeholder="Dirección *" required />
+          <input type="tel" name="telefono" id="phone" placeholder="Teléfono *" required />
+          <input type="email" name="email" id="email" placeholder="Correo electrónico *" required />
+
+          <button type="submit">Enviar Pedido</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="social-media">
+      <a href="https://www.facebook.com/share/1CKnt9GJRL/" target="_blank" rel="noopener noreferrer">
+        <img src="img/facebook.png" alt="Facebook" />
+      </a>
+      <a href="https://www.instagram.com/ecorenovable" target="_blank" rel="noopener noreferrer">
+        <img src="img/instagram.jpeg" alt="Instagram" />
+      </a>
+      <a href="https://wa.me/+50255026081" target="_blank" rel="noopener noreferrer">
+        <img src="img/telefono.png" alt="Whatsapp" />
+      </a>
+    </div>
+    <p>&copy; 2025 Desarrollado por JAC</p>
+  </footer>
+
+  <!-- Carga librería EmailJS una sola vez -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Archivo JS externo -->
+  <script src="script.js"></script>
+</body>
+
+</html>
+
